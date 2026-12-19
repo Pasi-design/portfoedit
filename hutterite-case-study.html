@@ -67,6 +67,24 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{background:var(--fc-pa
 .fc-client-evidence figcaption a{display:block;color:#456d3e;text-decoration:none;font-weight:700;margin-top:auto;padding-top:6px}
 .fc-client-evidence figcaption a:hover{text-decoration:underline}
 @media(max-width:600px){.fc-project-explore{padding:15px;margin:24px 0 30px}.fc-figma-frame{min-height:310px;aspect-ratio:4/5}.fc-explore-actions,.fc-client-evidence{grid-template-columns:minmax(0,1fr)}.fc-client-visual{height:300px}.fc-client-evidence figcaption{padding:14px}}
+
+/* Hutterite buyer and vendor challenges — keep the two audiences distinct. */
+.fc-market-challenges{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:27px 0 22px}
+.fc-market-challenges .fc-problem{min-width:0;min-height:0;padding:23px 20px 24px;display:flex;flex-direction:column}
+.fc-market-challenges .fc-problem .n{color:#e4cf98;font-size:.68rem;letter-spacing:.075em}
+.fc-market-challenges .fc-problem h3{color:#fffefa;font-size:1.02rem;line-height:1.35;margin:19px 0 8px}
+.fc-market-challenges .fc-problem p{color:#dce5d7;font-size:.85rem;line-height:1.7;margin:0}
+.fc-market-question{margin:22px 0 0}
+@media(min-width:601px) and (max-width:760px){.fc-market-challenges{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fc-market-challenges{grid-template-columns:minmax(0,1fr);gap:10px}.fc-market-challenges .fc-problem{padding:19px 18px}.fc-market-challenges .fc-problem h3{margin-top:12px}.fc-market-question{padding:20px 16px;grid-template-columns:36px minmax(0,1fr);gap:13px}.fc-market-question .fc-note-mark{width:35px;height:35px}}
+/* The shared homepage CTA palette is light; this particular banner is dark. */
+.cta-banner.fc-cta{color:#fffefa}
+.cta-banner.fc-cta .inner h2{color:#fffefa}
+.cta-banner.fc-cta .inner p{color:#dce5d7}
+.cta-banner.fc-cta .inner .eyebrow{color:#e4cf98!important}
+.cta-banner.fc-cta .cta-actions .cta-email{color:#fffefa;overflow-wrap:anywhere}
+.cta-banner.fc-cta .cta-actions .cta-email::after{background:rgba(255,254,250,.6)}
+.cta-banner.fc-cta .cta-actions .cta-email:hover::after{background:#fffefa}
 </style>
 </head>
 <body>
@@ -81,7 +99,21 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{background:var(--fc-pa
 <div class="fc-project-bar"><div class="fc-meta"><span>My role</span><strong>UI/UX Designer</strong></div><div class="fc-meta"><span>Timeline</span><strong>6 weeks · UI &amp; UX</strong></div><div class="fc-meta"><span>Platform</span><strong>WordPress · WooCommerce · Elementor</strong></div><div class="fc-meta"><span>Tools</span><strong>Figma · FigJam · Notion</strong></div></div>
 </div></section>
 <section class="fc-layout"><aside class="fc-side"><div class="fc-side-inner"><div class="fc-side-label">The story</div><nav><a href="#overview" class="active">01&nbsp; Problem</a><a href="#process">02&nbsp; Focused process</a><a href="#challenge">03&nbsp; Scope change</a><a href="#experience">04&nbsp; Design decisions</a><a href="#outcome">05&nbsp; What’s next</a></nav></div></aside><div class="fc-content">
-<section class="fc-section" id="overview"><div class="fc-eyebrow">01 / Problem</div><h2>Two audiences. <em>One complex product.</em></h2><p class="fc-intro">I design commerce experiences that make complex product catalogues and everyday vendor workflows easier to navigate. This project brought that challenge to a Canadian marketplace connecting Hutterite colonies and local businesses with buyers.</p><div class="fc-problem-grid"><article class="fc-problem"><span class="n">BUYERS</span><h3>Find the right offer</h3><p>Navigate hundreds of products, verify sellers and understand local availability.</p></article><article class="fc-problem"><span class="n">VENDORS</span><h3>Manage daily operations</h3><p>Create and update listings, manage orders and respond to enquiries without a complicated dashboard.</p></article><article class="fc-problem"><span class="n">MARKETPLACE</span><h3>Connect both sides</h3><p>Keep the experience coherent for different sellers, departments and purchase intents.</p></article></div></section>
+<section class="fc-section" id="overview">
+<div class="fc-eyebrow">01 / Problem &amp; challenge</div>
+<h2>Make complexity feel <em>manageable.</em></h2>
+<p class="fc-intro">I design commerce experiences that make complex product catalogues and everyday vendor workflows easier to navigate. This project brought that challenge to a Canadian marketplace connecting Hutterite colonies and local businesses with buyers.</p>
+<p>The platform had to serve buyers with different shopping needs and vendors with different levels of digital confidence. The design needed to solve for both sides without making the experience feel fragmented.</p>
+<div class="fc-problem-grid fc-market-challenges" aria-label="Buyer and vendor challenges">
+  <article class="fc-problem"><span class="n">BUYER / 01</span><h3>A broad catalogue</h3><p>Hundreds of products across 14 departments need clear structure, useful filtering and intuitive discovery.</p></article>
+  <article class="fc-problem"><span class="n">BUYER / 02</span><h3>Trust and availability</h3><p>Buyers need to understand who is selling and whether location-dependent fresh products can reach them.</p></article>
+  <article class="fc-problem"><span class="n">BUYER / 03</span><h3>Different purchase intents</h3><p>Services, custom work and wholesale enquiries do not always fit a standard add-to-cart journey.</p></article>
+  <article class="fc-problem"><span class="n">VENDOR / 01</span><h3>Low digital confidence</h3><p>Complex admin tools can discourage vendors from adding listings or managing orders consistently.</p></article>
+  <article class="fc-problem"><span class="n">VENDOR / 02</span><h3>Multiple departments</h3><p>A single colony may operate several shops, each with different products, stock and enquiries.</p></article>
+  <article class="fc-problem"><span class="n">VENDOR / 03</span><h3>Daily operations</h3><p>Vendors need straightforward ways to create listings, update stock, track orders and respond to quotes.</p></article>
+</div>
+<div class="fc-note fc-market-question"><div class="fc-note-mark" aria-hidden="true">?</div><p><strong>Core design question</strong><br>How might we make a complex multi-vendor marketplace feel simple, trustworthy and local for buyers — while giving vendors a dashboard they can use confidently?</p></div>
+</section>
 <section class="fc-section" id="process"><div class="fc-eyebrow">02 / Focused process</div><h2>Six weeks to bring <em>both sides together.</em></h2><p class="fc-intro">My role covered UX research, information architecture, user flows, UI design, prototyping and a shared design system. Rather than treating the storefront and dashboard separately, I designed them as connected journeys.</p><div class="fc-process"><article class="fc-phase"><span>DISCOVER</span><h3>Understand the model</h3><p>Research buyers, sellers, location-based delivery and catalogue requirements.</p></article><article class="fc-phase"><span>STRUCTURE</span><h3>Map the journeys</h3><p>Organise storefront navigation and vendor tasks around buyer and seller needs.</p></article><article class="fc-phase"><span>DESIGN</span><h3>Prototype and refine</h3><p>Build responsive interfaces for both sides and refine the flows from feedback.</p></article></div><div class="fc-responsibilities"><span>UX research</span><span>User flows</span><span>Responsive UI</span><span>Design system</span><span>Prototyping</span><span>Vendor dashboard</span></div></section>
 <section class="fc-section" id="challenge"><div class="fc-eyebrow">03 / What didn’t go to plan</div><h2>Midway through, the brief <em>changed.</em></h2><p class="fc-intro">The initial scope focused on products. Midway through the project, the client explained that the colonies also provide services, and asked us to include them in the marketplace.</p><p>The existing product-first user flow was no longer sufficient. Services have a different purchase intent: buyers may need to enquire, request a quote or discuss the work instead of simply adding an item to a cart. It also introduced a new set of needs for vendors.</p><div class="fc-problem-grid"><article class="fc-problem"><span class="n">ORIGINAL ASSUMPTION</span><h3>Products only</h3><p>We had planned around browsing and ordering physical goods.</p></article><article class="fc-problem"><span class="n">NEW REQUIREMENT</span><h3>Services too</h3><p>The client needed the same platform to support community service providers.</p></article><article class="fc-problem"><span class="n">OUR RESPONSE</span><h3>Research and adapt</h3><p>We researched the additional journey, revised the user flow and integrated services into the experience.</p></article></div><div class="fc-note"><div class="fc-note-mark">✳</div><p><strong>What I learned</strong><br>A clear initial scope is important, but a marketplace needs to accommodate real business behaviour. I learned to revisit assumptions when a new requirement changes the user journey, rather than forcing it into an existing flow.</p></div><h3>Client review &amp; feedback</h3><p>Feedback and review exchanges helped align design decisions with the client team and prepare the work for development.</p>
 <div class="fc-evidence-grid fc-client-evidence">

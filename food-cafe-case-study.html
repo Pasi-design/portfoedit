@@ -103,6 +103,16 @@ body{background:var(--fc-paper);color:var(--fc-ink);font-family:var(--fc-sans)}
 @media(max-width:650px){.fc-flow-compare{grid-template-columns:minmax(0,1fr)}.fc-artifact-visual--flow{height:auto;min-height:0}.fc-artifact-visual--flow img{height:auto;max-height:350px}.fc-flow-simple{min-height:0;padding-top:4px;padding-bottom:20px}.fc-showcase-grid{grid-template-columns:1fr;gap:12px}.fc-showcase-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}.fc-showcase-card .fc-artifact-visual{height:210px;padding:9px}.fc-showcase-caption{padding:14px 12px;justify-content:center}.fc-showcase-caption .fc-artifact-link{margin-top:6px}.fc-artifact-visual--wireframes{padding:9px}.fc-artifact-caption{padding:12px}.fc-artifact-card-head{padding:15px 15px 12px}}
 @media(max-width:350px){.fc-showcase-card{grid-template-columns:minmax(0,1fr)}.fc-showcase-card .fc-artifact-visual{height:200px}}
 #outcome{border-bottom:0;padding-bottom:0}
+
+/* Research insights: a nested editorial block within Focused process. */
+.fc-research-insights{margin:44px 0 38px;padding-top:30px;border-top:1px solid var(--fc-line)}
+.fc-research-insights .fc-eyebrow{margin-bottom:15px}
+.fc-research-insights h3{font:700 clamp(2rem,3.8vw,3.5rem)/1.08 var(--fc-sans);letter-spacing:-.065em;color:var(--fc-ink);max-width:780px;margin:0 0 20px}
+.fc-research-insights h3 em{font:italic 600 1em var(--fc-serif);color:var(--fc-red)}
+.fc-research-insights>p{max-width:780px}
+.fc-research-insights .fc-insights{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
+.fc-research-insights .fc-insight{min-width:0;grid-template-columns:30px minmax(0,1fr)}
+@media(max-width:600px){.fc-research-insights{margin:32px 0;padding-top:24px}.fc-research-insights h3{font-size:clamp(1.9rem,8vw,2.5rem);margin-bottom:16px}.fc-research-insights .fc-insights{grid-template-columns:minmax(0,1fr);margin-top:18px}.fc-research-insights .fc-insight{padding:16px 0;grid-template-columns:25px minmax(0,1fr);gap:10px}}
 </style>
 <link rel="stylesheet" href="food-cafe-prototype/prototype.css">
 </head>
@@ -121,6 +131,18 @@ body{background:var(--fc-paper);color:var(--fc-ink);font-family:var(--fc-sans)}
 <div class="fc-content">
 <section class="fc-section" id="overview"><div class="fc-eyebrow">01 / Problem</div><h2>Ordering food should not feel like <em>work.</em></h2><p class="fc-intro">Food Cafe was a mobile ordering concept for busy professionals, students and families. In four weeks, my job was to reduce decision friction without removing the choices people need.</p><div class="fc-problem-grid" id="challenge"><article class="fc-problem"><span class="n">01 / DISCOVERY</span><h3>Choice overload</h3><p>Make it easier to find a relevant meal among competing options.</p></article><article class="fc-problem"><span class="n">02 / CUSTOMISATION</span><h3>Too many choices</h3><p>Avoid dense option screens that interrupt the ordering journey.</p></article><article class="fc-problem"><span class="n">03 / CHECKOUT</span><h3>Unclear totals</h3><p>Make items, delivery charges and final totals easy to review.</p></article></div></section>
 <section class="fc-section" id="process"><div class="fc-eyebrow">02 / Focused process</div><h2>Four weeks. <em>Three priorities.</em></h2><p class="fc-intro" id="research">I used competitor reviews and user interviews to map the main friction points, then turned that research into a focused prototype. The goal was to test the journey, not simply polish screens.</p><div class="fc-process"><article class="fc-phase"><span>RESEARCH</span><h3>Discover</h3><p>Interview users and review comparable food-ordering experiences.</p></article><article class="fc-phase"><span>FLOW</span><h3>Define</h3><p>Map the browse, customise and checkout journeys around the highest-friction decisions.</p></article><article class="fc-phase"><span>UI</span><h3>Design</h3><p>Build wireframes, high-fidelity screens and reusable components in Figma.</p></article><article class="fc-phase"><span>TEST</span><h3>Refine</h3><p>Use interactive prototypes and usability feedback to revisit customisation and checkout.</p></article></div><div class="fc-responsibilities"><span>UX research</span><span>User flows</span><span>UI design</span><span>Prototyping</span><span>Design system</span><span>Usability iteration</span></div>
+<div class="fc-research-insights" id="research-insights" aria-labelledby="fc-research-heading">
+  <div class="fc-eyebrow">Research &amp; insights</div>
+  <h3 id="fc-research-heading">Start with what people need. Then shape the <em>flow.</em></h3>
+  <p>The discovery phase included a competitor review and user interviews to understand how people browse, customise and complete food orders. The findings informed the information architecture and the core browse, order and track journeys.</p>
+  <div class="fc-insights">
+    <div class="fc-insight"><b>01</b><p>People want to reach a relevant meal in just a few taps. Make discovery feel immediate.</p></div>
+    <div class="fc-insight"><b>02</b><p>Show customisation choices progressively instead of presenting every option at once.</p></div>
+    <div class="fc-insight"><b>03</b><p>Keep checkout predictable, with order details and totals easy to review.</p></div>
+    <div class="fc-insight"><b>04</b><p>Recommendations should support discovery without competing with the user's goal.</p></div>
+    <div class="fc-insight"><b>05</b><p>Make order status easy to find so people are not left wondering what happens next.</p></div>
+  </div>
+</div>
 <div class="fc-artifact-block" id="user-flow">
 <h3>Mapping the ordering journey</h3>
 <p>A simple ordering path establishes the core task. The final flow expands it to include account access, discovery, favourites, payment, tracking and review.</p>
