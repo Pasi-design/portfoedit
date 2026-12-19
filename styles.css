@@ -1951,7 +1951,7 @@ html[data-theme="dark"] .about-panel p,html[data-theme="dark"] .career-content p
 .ladder-caption strong{font:500 clamp(1.45rem,2.6vw,2rem)/1 'Manrope',sans-serif;letter-spacing:-.055em;color:#fff;text-transform:lowercase}
 .ladder-caption em{font:500 .72rem 'Manrope',sans-serif;font-style:normal;color:rgba(255,255,255,.68)}
 .gallery-carousel-progress{height:2px;background:var(--line);margin:0 2px 17px;overflow:hidden}
-.gallery-carousel-progress span{display:block;width:14.285%;height:100%;background:var(--cobalt);transition:width .35s ease}
+.gallery-carousel-progress span{display:block;width:11.111%;height:100%;background:var(--cobalt);transition:width .35s ease}
 .gallery-project-captions{display:flex;justify-content:space-between;gap:12px;overflow-x:auto;margin:0 0 8px;scrollbar-width:none}
 .gallery-project-captions>span{display:flex;align-items:center;gap:7px;color:var(--ink-2);opacity:.58;white-space:nowrap;transition:opacity .25s ease}
 .gallery-project-captions>span b{font:700 .63rem 'IBM Plex Mono',monospace;color:var(--cobalt)}
@@ -1975,30 +1975,104 @@ html[data-theme="dark"] .about-panel p,html[data-theme="dark"] .career-content p
 html[data-theme="dark"] .skill-group--growth .growth-service-link{background:rgba(130,140,255,.1);border-color:rgba(150,158,255,.25);color:#b9c0ff}
 html[data-theme="dark"] .skill-group--growth .growth-service-link:hover{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
 
+/* Laptop mockups for the two new gallery projects. Screens retain their native aspect ratios. */
+.gallery-project--uxerblend{
+  background:radial-gradient(ellipse at 70% 28%,#e4a16b 0%,transparent 54%),
+    radial-gradient(ellipse at 10% 44%,#568b8a 0%,transparent 60%),
+    linear-gradient(155deg,#e8d7c4 0%,#66695c 55%,#25343b 100%);
+}
+.gallery-project--ziaraco{
+  background:radial-gradient(ellipse at 67% 18%,#ede0cf 0%,transparent 58%),
+    radial-gradient(ellipse at 6% 45%,#b09383 0%,transparent 60%),
+    linear-gradient(155deg,#dfcfc1 0%,#927b70 53%,#40332c 100%);
+}
+.gallery-project--laptop .gallery-laptop{
+  position:absolute;top:42%;left:50%;width:94%;display:block;
+  transform:translate(-50%,-50%);z-index:1;
+  filter:drop-shadow(0 17px 15px rgba(24,21,18,.35));
+}
+.gallery-laptop-screen{
+  position:relative;display:block;width:88%;margin:0 auto;
+  padding:3.2% 2.1% 2.3%;border-radius:5% 5% 1.6% 1.6% / 8% 8% 3% 3%;
+  background:linear-gradient(145deg,#41454a,#0e1014 36%,#25272b);
+  border:1px solid #777b80;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.gallery-laptop-screen:before{
+  content:"";position:absolute;top:2.5%;left:50%;width:2.2%;aspect-ratio:1;
+  transform:translateX(-50%);border-radius:50%;background:#111b2b;
+  box-shadow:inset 0 0 0 1px #505762;
+}
+.gallery-laptop-screen img{
+  display:block;width:100%;height:auto;object-fit:contain;border-radius:1px;
+}
+.gallery-project--laptop:hover img,.gallery-project--laptop:focus-visible img{
+  transform:none;filter:none;
+}
+.gallery-laptop-base{
+  position:relative;display:block;width:100%;height:0;padding-bottom:3.4%;
+  margin-top:-1px;background:linear-gradient(180deg,#e7e8ea 0%,#a0a4aa 36%,#62666d 100%);
+  border-radius:1% 1% 12% 12% / 15% 15% 100% 100%;
+  box-shadow:0 2px 0 rgba(20,22,28,.55);
+}
+.gallery-laptop-base:before{
+  content:"";position:absolute;top:0;left:42%;right:42%;height:48%;
+  border-radius:0 0 30% 30%;background:#747880;
+}
+.gallery-project--laptop .gallery-project-shade{
+  z-index:0;background:linear-gradient(180deg,transparent 25%,rgba(15,17,22,.08) 50%,rgba(15,17,22,.76) 100%);
+}
 
-/* NEW CASE STUDY CARDS — UXerBlend + Lankaway */
-.new-project-cover{height:300px;isolation:isolate}
-.uxblend-cover{background:#d9f36c;color:#15201b}
-.uxblend-art{position:absolute;inset:0;padding:22px 25px;overflow:hidden;background:radial-gradient(circle at 78% 38%,#f7ffb5 0 9%,transparent 9.5%),linear-gradient(135deg,#d9f36c,#b9e94d 58%,#e9f6a5)}
-.uxblend-art-top,.uxblend-art-bottom{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;font:700 .58rem 'IBM Plex Mono',monospace;letter-spacing:.1em}
-.uxblend-art-top span:last-child{opacity:.62}
-.uxblend-art-title{position:relative;z-index:2;margin-top:27px;font:800 clamp(2.6rem,5vw,4.4rem)/.82 'Manrope',sans-serif;letter-spacing:-.09em}
-.uxblend-art-title em{font-family:'Playfair Display',serif;font-weight:600;color:#465b24}
-.uxblend-art-orbit{position:absolute;border:1px solid rgba(21,32,27,.25);border-radius:50%;width:310px;height:310px;right:-40px;top:35px;transform:rotate(-25deg)}
-.uxblend-orbit-two{width:220px;height:390px;right:5px;top:-40px;transform:rotate(34deg)}
-.uxblend-art-bottom{position:absolute;left:25px;right:25px;bottom:19px;border-top:1px solid rgba(21,32,27,.3);padding-top:12px;font-size:.54rem}
-.uxblend-art-bottom b{font:700 1.3rem 'Manrope',sans-serif}
-.lankaroute-cover{background:#102c2c;color:#f6f2e7}
-.lankaroute-art{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 18% 20%,#255a4e 0,transparent 45%),linear-gradient(135deg,#102c2c,#173e3a 60%,#0c2427)}
-.lr-map-grid{position:absolute;inset:-20%;opacity:.23;background-image:linear-gradient(35deg,transparent 47%,#9fc6a5 48%,transparent 49%),linear-gradient(120deg,transparent 47%,#9fc6a5 48%,transparent 49%);background-size:52px 52px;transform:rotate(-12deg)}
-.lr-route-line{position:absolute;width:430px;height:210px;left:28%;top:15%;border:3px dashed #e4c875;border-color:#e4c875 transparent transparent transparent;border-radius:50%;transform:rotate(-23deg)}
-.lr-pin{position:absolute;z-index:2;width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:grid;place-items:center;font:700 .65rem 'IBM Plex Mono',monospace;color:#17302b;background:#e4c875;box-shadow:0 8px 22px #071b1b66}
-.lr-pin-start{left:27%;top:27%}.lr-pin-end{right:15%;top:16%;background:#f4f0df}
-.lr-app-panel{position:absolute;z-index:3;left:9%;bottom:13%;width:57%;min-width:250px;padding:17px 19px 16px;background:rgba(246,242,231,.96);color:#183532;border-radius:15px;box-shadow:0 20px 45px #061b1b70;transform:rotate(-3deg)}
-.lr-panel-top{display:flex;justify-content:space-between;font:700 .52rem 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#648078}
-.lr-panel-top span:last-child{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#d8e7d7;color:#183532}
-.lr-app-panel strong{display:block;margin:9px 0 14px;font:800 1.55rem/.98 'Manrope',sans-serif;letter-spacing:-.07em}.lr-app-panel strong em{font-family:'Playfair Display',serif;color:#55856b}
-.lr-panel-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;border-top:1px solid #d6ded2;padding-top:10px;font-size:.54rem;color:#718079}
-.lr-panel-stats span{display:flex;flex-direction:column;gap:3px}.lr-panel-stats b{font:700 .5rem 'IBM Plex Mono',monospace;color:#2e6254;letter-spacing:.08em}
-.lr-route-label{position:absolute;right:18px;bottom:20px;font:600 .53rem 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#d7e7d5;opacity:.78}
-@media(max-width:700px){.new-project-cover{height:250px}.uxblend-art{padding:18px}.uxblend-art-title{font-size:3rem}.lr-app-panel{left:7%;width:67%;min-width:0}.lr-app-panel strong{font-size:1.25rem}.lr-route-label{font-size:.44rem}}
+/* Homepage dark theme — contrast fixes limited to About, Process, Experience and Toolkit. */
+html[data-theme="dark"] #about.about-story,
+html[data-theme="dark"] #toolkit.toolkit-section{background:var(--paper-2)}
+html[data-theme="dark"] #process.process-section{background:var(--paper)}
+
+/* About: readable text over dark chapter surfaces, including inactive chapters. */
+html[data-theme="dark"] #about .about-journey-rail,
+html[data-theme="dark"] #about .about-journey-rail .mono-tag{color:#b5b7c2}
+html[data-theme="dark"] #about .about-rail-line{background:linear-gradient(90deg,var(--cobalt),var(--line))}
+html[data-theme="dark"] #about .about-panel{opacity:.9}
+html[data-theme="dark"] #about .about-panel.is-current{opacity:1}
+html[data-theme="dark"] #about .about-panel:nth-child(3){background:#1b2929}
+html[data-theme="dark"] #about .about-panel-label{color:#aeb3ff}
+html[data-theme="dark"] #about .about-panel h3 em,
+html[data-theme="dark"] #about .about-story-head h2 span{color:var(--cobalt-bright)}
+html[data-theme="dark"] #about .about-panel-number{color:#707896}
+html[data-theme="dark"] #about .about-panel-foot{color:#c1c4d0;border-color:var(--line)}
+html[data-theme="dark"] #about .about-stats--strip{border-color:var(--line)}
+
+/* Process: dark background, clear stage labels, and contrasting active numbers. */
+html[data-theme="dark"] #process .process-track:before{background:linear-gradient(90deg,var(--amber),var(--line),var(--cobalt))}
+html[data-theme="dark"] #process .process-stage-no{border-color:#505775}
+html[data-theme="dark"] #process .process-stage.is-visible .process-stage-no{
+  background:var(--cobalt);color:#11131b;border-color:var(--cobalt)
+}
+html[data-theme="dark"] #process .process-stage-kicker{color:var(--cobalt-bright)}
+html[data-theme="dark"] #process .process-stage-output{color:#b5b7c2}
+
+/* Experience: dates, role labels and chips are readable on dark surfaces. */
+html[data-theme="dark"] #experience .career-spine{background:var(--line)}
+html[data-theme="dark"] #experience .career-date,
+html[data-theme="dark"] #experience .career-content h3 span{color:#b5b7c2}
+html[data-theme="dark"] #experience .career-node{border-color:#505775}
+html[data-theme="dark"] #experience .career-stop.is-visible .career-node{
+  background:var(--cobalt);color:#11131b;border-color:var(--cobalt)
+}
+html[data-theme="dark"] #experience .career-type{color:var(--amber)}
+html[data-theme="dark"] #experience .career-tags span{background:#252938;color:#d8dae4;border-color:#41465a}
+
+/* Toolkit: readable floating labels and a subtle dark-mode orbit. */
+html[data-theme="dark"] #toolkit .toolkit-copy h2 em{color:var(--cobalt-bright)}
+html[data-theme="dark"] #toolkit .toolkit-note,
+html[data-theme="dark"] #toolkit .tool-cloud-caption{color:#b5b7c2}
+html[data-theme="dark"] #toolkit .tool-orbit{border-color:rgba(161,166,255,.3)}
+html[data-theme="dark"] #toolkit .tool-cloud:before{background:radial-gradient(circle,#363b62 0%,rgba(54,59,98,.35) 48%,transparent 72%)}
+html[data-theme="dark"] #toolkit .tool-float span{color:#f2f1ed}
+html[data-theme="dark"] #toolkit .tool-float--figma b{color:#ad3925}
+html[data-theme="dark"] #toolkit .tool-float--ai b{color:#8a500e}
+html[data-theme="dark"] #toolkit .tool-float--claude b{color:#82512a}
+html[data-theme="dark"] #toolkit .tool-float--chatgpt b{color:#17664f}
+html[data-theme="dark"] #toolkit .tool-float--canva b{color:#245c9d}
+
+/* Experience: remove only the dark-mode entry background. */
+html[data-theme="dark"] #experience .career-content{background:transparent}
